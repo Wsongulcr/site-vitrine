@@ -1,0 +1,703 @@
+body{
+    background-color: #ecebe5;
+    
+}
+
+main{
+    display:grid;
+    grid-template-columns: 25% 25% 25% 25%;
+}
+
+
+/* entete  - logo */
+#logo img{
+  display: block;       
+  margin: 0 auto;       
+  position: relative;   
+  top: 0; 
+  width: 200px;
+  height: 100px;
+  grid-column: span 4;
+}
+
+
+/* contactez-nous*/
+.contact{
+  position: absolute;  
+  top: 0;              
+  right: 0;            
+  margin: 10px;        
+  text-decoration: none; 
+  color: rgb(78, 73, 73); 
+}
+
+.contact a {
+  display: flex; 
+  align-items: center; 
+  text-decoration: none;
+  color: rgb(78, 73, 73); 
+}
+
+.contact img {
+  margin-right: 5px; 
+  height: 15px; 
+}
+
+.contact a:hover{
+  color: black;; 
+  transition: linear .3s; 
+}
+
+/* credits*/
+#credits a {
+  position: absolute;
+  border-radius: 10px;
+  background-color: #4b4b4b;
+  color:#a8b18e;
+  text-decoration: none;
+  top: 30px;
+  left: 50px;
+  padding-left: 15px;
+  padding-right: 15px;
+  padding-top: 10px;
+  padding-bottom: 10px; 
+}
+
+#credits a:hover{
+  background-color:rgb(57, 54, 54);  
+  transition: linear .3s;
+  box-shadow: 0px 0px 10px black;
+  transition: linear .3s;
+}
+
+
+/* Barre de menu */
+#menu a{
+  color: #a8b18e;
+  text-decoration: none;
+  font-size: 20px;
+  padding:10px ;
+  margin:0%;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+#menu{
+  Position : sticky; 
+  top : 0px; 
+  background-color: #e9e6d9;
+  text-align: center;
+  padding: 20px;
+  border-bottom: 1px #e0dfc4 solid;  
+}
+
+#menu a:hover{
+  color: #71775c;; 
+  transition: linear .3s;     
+}
+
+
+/* Header*/
+header{
+  background-image: url(entete.png);
+  grid-column: span 3;
+  text-align: center;
+  background-size : 100% 100%;
+  height: 400px;
+  background-position: center;
+  border-radius: 20px;
+  margin-left: 30px;
+  margin-right: 30px;   
+}
+
+header h1{
+  font-family: libre baskerville  ;
+  font-size: 4em;
+  color: rgb(78, 73, 73);
+  padding-top: 50px;
+  padding-bottom: 10px;
+}
+
+header a {
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  background-color: #a8b18e;
+  text-decoration: none;
+}
+
+#appn h2{
+  text-align: center;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+#appn p{
+  text-align: center;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+
+
+/* Pourquoi nous choisir*/
+#highlights {
+  text-align: center;
+  padding: 20px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+#highlights h2 {
+  margin-bottom: 20px;
+}
+
+.points {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  justify-items: center;
+  align-items: start;
+}
+
+.point {
+ 
+  font-size: 1rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.point strong {
+  display: block;
+  margin-bottom: 5px;
+}
+
+
+/*commantaire*/
+.testimonials {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 4rem auto;
+  padding: 0 2rem;
+}
+
+.testimonial-card {
+  text-align: center;
+  padding: 2rem;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin: 20px;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.testimonial-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin: 0 auto 1rem;
+  object-fit: cover;
+  border: 3px solid #f5f5f5;
+}
+
+.stars {
+  color: #ffd700;
+  margin: 1rem 0;
+  font-size: 1.2rem;
+}
+
+  
+ 
+/*en bas de la page*/
+footer {
+  background-color: #f4e8e1;
+  padding: 20px;
+  text-align: center;
+  font-size: 0.9em;
+  color: #4b4b4b;
+}
+
+footer h3 {
+  font-size: 1.2em;
+  margin-bottom: 10px;
+}
+
+#social-links {
+  margin: 10px 0;
+}
+
+#social-links a {
+  margin: 0 10px;
+  display: inline-block;
+  text-decoration: none;
+}
+
+#social-links img {
+  width: 30px;
+  height: 30px;
+}
+
+
+/*s'inscrire*/
+#newsletter-form {
+  margin: 20px 0;
+}
+
+#newsletter-form input[type="email"] {
+  padding: 10px;
+  font-size: 1em;
+  width: 300px;
+  max-width: 80%;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-right: 10px;
+}
+
+#newsletter-form button {
+  padding: 10px 20px;
+  background-color: #a8b18e;
+  color: white;
+  font-size: 1em;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#newsletter-form button:hover {
+  background-color: #8d9671;
+}
+
+
+/* les bouquet avec le nom, le prix et le bouton commander*/
+.article a{
+  background-color: rgb(78, 73, 73);
+  text-decoration: none;
+  color: #eac6c6;
+  text-align: center;
+  border-radius: 10px;
+  padding: 10px;
+  margin-top: 20px;
+  margin-bottom: 20px;  
+}
+
+.article { 
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+  text-align: center;
+  box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  margin: 15px;
+  background-color:white;
+  background-size: 100%;
+  color: #eac6c6;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.article img{
+  display: grid;
+  width: 100%;
+  height: 300px;
+  grid-column: span 2;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  grid-row: span 1;
+  grid-template-rows: 50% 50%;    
+}
+.article .caption {
+  grid-column: span 1;
+  padding: 15px;
+}
+.article .price{
+grid-column: span 1;
+  padding: 15px;
+}
+
+/* les bouquets personnalisé*/
+.article input{
+  background-color: rgb(78, 73, 73);
+  color: #eac6c6;
+  text-align: center;
+  border-radius: 10px;
+  padding: 10px;
+  margin-top: 20px;
+  margin-bottom: 20px;    
+}
+
+input[type="checkbox"] {
+  margin: 5px 0;
+}
+
+input[type="number"] {
+width: 100px;
+padding: 5px;
+border: 1px solid #ccc;
+border-radius: 4px;
+text-align: center;
+}
+
+
+.article a:hover{
+    box-shadow: 0px 0px 10px black;
+    transition: linear .3s;
+}
+
+
+.container {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+}
+
+.section-gauche {
+  width: 40%;
+  background-color: #f8f8f8;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+
+
+.section-gauche img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.section-droite {
+  width: 60%;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+h1 {
+  font-size: 24px;
+  color: #333;
+}
+
+.section-formulaire {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+input:focus {
+  border-color: #a8b18e;
+  outline: none;
+}
+
+button {
+  background-color: #a8b18e;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+button:hover:not(:disabled) {
+  background-color: #8d9d6f;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+  margin-top: 5px;
+}
+  
+#contact-header {
+  text-align: center;
+  padding: 40px 20px;
+  margin-bottom: 20px;
+ 
+}
+
+#contact-header h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 36px;
+  margin: 0;
+  color: #333;
+}
+
+#contact-header p {
+  font-size: 18px;
+  color: #666;
+}
+
+
+
+
+.contact-card {
+  display: grid;
+  flex-direction: column;
+  align-items: center;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 40px;
+  border-radius: 10px;
+  margin: 0px 50px 30px 50px;
+  grid-template-columns: 33% 33% 33%;
+}
+
+.contact-item {
+  text-align: center;
+  margin: 20px;
+}
+
+
+.contact-item h2 {
+  margin-bottom: 10px;
+  font-size: 20px;
+  color: #333;
+  
+}
+
+.contact-item p {
+  color: #666;
+  font-size: 16px;
+}
+
+#contact-form h2{
+  color: #333;
+  display: grid;
+  grid-column: span 1;
+}
+
+.contact-form {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  color: #555845;
+}
+
+.form-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-item label {
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+
+.form-item textarea {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  width: 100%;
+  font-size: 16px;
+
+}
+
+textarea {
+  resize: vertical;
+}
+
+
+  
+.section{
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0px 0px 10px rgb(102, 99, 99);
+}
+.section label{
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+  
+
+
+@media (max-width:1200px) { 
+  main { 
+      width: 100%; 
+      grid-template-columns: 33% 33% 33%; 
+      } 
+  header {
+      grid-column: span 3; 
+  }
+}
+
+@media (max-width:800px) { 
+  main { 
+      width: 100%; 
+      grid-template-columns: 50% 50%; 
+      } 
+  header {
+      grid-column: span 2; 
+  }
+  #contact-form h2{
+    grid-column: span 3;
+  }
+  .left-section{
+    grid-column: span 2;
+  }
+  .right-section{
+    grid-column: span 2;
+  }
+}
+
+
+@media (max-width:500px) { 
+  main { 
+      width: 100%; 
+      grid-template-columns: auto; 
+      } 
+  header {
+      grid-column: span 1;
+      
+  }
+  .article{
+    margin-left: 50px;
+      margin-right: 50px;
+  }
+  #contact-form h2{
+    grid-column: span 3;
+  }
+  .left-section{
+    grid-column: span 2;
+  }
+  .right-section{
+    grid-column: span 2;
+  }
+}
+
+
+#credits-section {
+   
+  padding: 40px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  color: #4b4b4b;
+  text-align: center;
+}
+
+#credits-section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #4b4b4b;
+}
+
+.credits-content {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+.credits-content p {
+  font-size: 1rem;
+  color: #4b4b4b;
+  margin-bottom: 20px;
+}
+
+.contact-info {
+  margin-top: 40px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.contact-info p {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.contact-info strong {
+  display: block;
+  margin-top: 10px;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.contact-info a {
+  color: #a8b18e;
+  text-decoration: none;
+}
+
+
+
+/* Mentions Légales Section */
+#mentions-legales {
+
+  padding: 40px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  color: #4b4b4b;
+  text-align: center;
+}
+
+#mentions-legales h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #4b4b4b;
+}
+
+.mentions-content {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+.mentions-content p {
+  font-size: 1rem;
+  color: #4b4b4b;
+  margin-bottom: 20px;
+}
+
+.mentions-content strong {
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.mentions-content a {
+  color: #a8b18e;
+  text-decoration: none;
+}
+
+
+
+
+
